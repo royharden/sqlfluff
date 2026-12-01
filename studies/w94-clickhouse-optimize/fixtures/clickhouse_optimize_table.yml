@@ -1,0 +1,48 @@
+# YML test files are auto-generated from SQL files and should not be edited by
+# hand. To help enforce this, the "hash" field in the file must match a hash
+# computed by SQLFluff when running the tests. Please run
+# `python test/generate_parse_fixture_yml.py`  to generate them after adding or
+# altering SQL files.
+_hash: eda6318102495ea877584c0eb7a489390f5a40e90438297d1a5b6a8206b1e507
+file:
+- statement:
+    optimize_table_statement:
+    - keyword: OPTIMIZE
+    - keyword: TABLE
+    - table_reference:
+        naked_identifier: sample_local
+    - keyword: FINAL
+- statement_terminator: ;
+- statement:
+    optimize_table_statement:
+    - keyword: OPTIMIZE
+    - keyword: TABLE
+    - table_reference:
+      - naked_identifier: sample_db
+      - dot: .
+      - naked_identifier: sample_local
+    - on_cluster_clause:
+      - keyword: 'ON'
+      - keyword: CLUSTER
+      - quoted_identifier: '''{cluster}'''
+    - keyword: PARTITION
+    - keyword: ID
+    - quoted_identifier: '''201901'''
+    - keyword: DEDUPLICATE
+    - keyword: BY
+    - column_reference:
+        naked_identifier: col_a
+    - comma: ','
+    - column_reference:
+        naked_identifier: col_b
+- statement_terminator: ;
+- statement:
+    optimize_table_statement:
+    - keyword: OPTIMIZE
+    - keyword: TABLE
+    - table_reference:
+        naked_identifier: sample_local
+    - keyword: DEDUPLICATE
+    - keyword: BY
+    - star: '*'
+- statement_terminator: ;

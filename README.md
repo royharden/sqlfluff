@@ -19,6 +19,8 @@ with [ELT](https://www.techtarget.com/searchdatamanagement/definition/Extract-Lo
 and dbt. **SQLFluff** will auto-fix most linting errors, allowing you to focus
 your time on what matters.
 
+Fork study: [ClickHouse OPTIMIZE TABLE parser regression](studies/w94-clickhouse-optimize/).
+
 ## Table of Contents
 
 1. [Dialects Supported](#dialects-supported)
